@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi 👋, I'm Bhavya Kumar
 
-<!--
-**BhavyaVLSI/BhavyaVLSI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech ECE (3rd Year) – Amity University, Noida  
+🔬 Interested in Semiconductor Devices, VLSI & Microelectronics  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- 🌱 Currently learning **Semiconductor Devices & CMOS Technology**
+- 🧪 Working on **Semiconductor Device based Project**
+- 💻 Tools: **Silvaco TCAD, LTSpice**
+- 🎯 Goal: Work in **Semiconductor Industry / Research (Fabrication & Devices)**
+
+---
+
+## 🛠️ Skills
+- Semiconductor Devices  
+- CMOS Technology  
+- Digital IC Design  
+- Circuit Simulation  
+
+---
+
+## 📂 Projects (Coming Soon 🚧)
+- MOSFET Simulation using Silvaco TCAD  
+- Device Analysis (Id-Vg, Id-Vd Characteristics)  
+
+---
+
+## 📫 Connect with Me
+- LinkedIn: https://linkedin.com/in/your-link  
+- Email: your-email@gmail.com  
+
+---
+
+⭐ “Learning devices from physics to fabrication”
